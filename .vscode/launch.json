@@ -1,0 +1,50 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Run Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/bin/python"
+        },
+        {
+            "name": "Python: Run main.py",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/bin/python"
+        },
+        {
+            "name": "Python: Run Phase 5 Feature Engineering",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/notebooks/03_feature_engineering_simple.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/bin/python"
+        },
+        {
+            "name": "Python: Run Phase 6 Training",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/notebooks/04_train_model.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/bin/python"
+        },
+        {
+            "name": "Python: Run Phase 7 Evaluation",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/notebooks/05_evaluate_model_simple.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/bin/python"
+        }
+    ]
+}
